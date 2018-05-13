@@ -1,4 +1,4 @@
-# Functional Enrichment Analysis and Network Construction
+##  Functional Enrichment Analysis and Network Construction
 This document describes how to use the EnrichR package.
 Below is a simple manual for using the package
 
